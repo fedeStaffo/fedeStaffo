@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<p align="left">My name is Federico and I am an IT engineer from Macerata, Italy.</p>
+<p align="left">My name is Federico and I am an IT engineer from Italy.</p>
 
 ###
 
